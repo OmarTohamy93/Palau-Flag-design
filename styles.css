@@ -1,0 +1,25 @@
+body {
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.flag-body {
+    width: 900px;
+    height: 600px;
+    background-color: #4AADD6;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.inner-circle {
+    width: 200px;
+    height: 200px;
+    background-color: #FFDE00;
+    border-radius: 50%;
+    position: absolute;
+    left: 200px;
+}
